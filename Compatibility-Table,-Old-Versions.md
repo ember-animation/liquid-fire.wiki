@@ -13,7 +13,7 @@ For older versions, you can pick one of these older Liquid Fire releases:
 | 1.8 through 1.10  | 0.17.x              |
 
 This is an ember-cli addon, so all you need is an npm install.
-For Ember 1.13 or newer, use:
+For Ember 4.0 or newer, use:
 
     ember install liquid-fire
 
