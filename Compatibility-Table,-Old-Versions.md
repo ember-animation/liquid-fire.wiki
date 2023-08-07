@@ -6,8 +6,9 @@ For older versions, you can pick one of these older Liquid Fire releases:
 
 | Ember Version     | Liquid Fire Release |
 | ----------------- | ------------------- |
-| 4.0 and newer     | latest              |
-| 2.12 through 4.12 | 0.35.x              |
+| 3.28 and newer    | latest              |
+| 3.16 through 4.12 | 0.35.x              |
+| 2.12 through 3.15 | 0.33.x              |
 | 1.13 through 2.11 | 0.29.x              |
 | 1.11 through 1.12 | 0.19.x              |
 | 1.8 through 1.10  | 0.17.x              |
